@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 Days of CSS — one small build every day</title>
+<meta name="description" content="A 100-day, build-along CSS curriculum. Every day: one small project, a live preview, a step-by-step walkthrough and the code. No frameworks, no build step.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="100 Days of CSS">
+<meta property="og:description" content="100 small builds. One lasting skill. A walkthrough for every day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239a8cff'/%3E%3Cstop offset='1' stop-color='%2363e0ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M11 21 21 11M11 11h10v10' stroke='%230b0c10' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#curriculum">Skip to the 100 days</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="./" aria-label="100 Days of CSS, home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__text">css<span class="brand__num">100</span></span>
+    </a>
+    <nav class="topbar__nav" aria-label="Sections">
+      <a href="#curriculum">Curriculum</a>
+      <a href="#how">How it works</a>
+      <a href="#deploy">Put it online</a>
+    </nav>
+    <a class="btn btn--primary btn--sm" id="topContinue" href="day.html?d=1">Start day 1</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero__copy">
+      <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> A 100-day build-along</p>
+      <h1>100 little builds.<br><em>One lasting skill.</em></h1>
+      <p class="lede">
+        CSS is learned with your hands, not your eyes. Every day you get one small thing to build &mdash;
+        a menu, a spinner, a sunset, a calculator &mdash; plus a live preview, a walkthrough, and the exact code.
+        Type it yourself. Break it. Change it. That's the whole method.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" id="heroContinue" href="day.html?d=1">Start with day 1 <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="#curriculum">See the full map</a>
+      </div>
+      <p class="hero__note" id="heroNote">No frameworks. No build tools. Just the cascade.</p>
+    </div>
+
+    <aside class="progress-card" aria-labelledby="progressTitle">
+      <h2 class="sr-only" id="progressTitle">Your progress</h2>
+      <div class="progress-card__ring">
+        <svg class="ring" viewBox="0 0 120 120" role="img" aria-labelledby="ringLabel">
+          <title id="ringLabel">Completed days</title>
+          <defs>
+            <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#9a8cff"/>
+              <stop offset="1" stop-color="#63e0ff"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring__track" cx="60" cy="60" r="52"/>
+          <circle class="ring__bar" id="ringBar" cx="60" cy="60" r="52"/>
+        </svg>
+        <div class="progress-card__pct"><span id="pct">0</span><small>%</small></div>
+      </div>
+      <div class="progress-card__meta">
+        <p class="progress-card__sub">done</p>
+        <p class="progress-card__count"><span id="doneCount">0</span><span class="progress-card__of">/ 100</span></p>
+        <p class="progress-card__streak" id="streak">No streak yet &mdash; finish day 1</p>
+      </div>
+      <a class="progress-card__next" id="nextUp" href="day.html?d=1">
+        <span class="progress-card__nextLabel">Up next</span>
+        <span id="nextUpTitle">Day 01</span>
+      </a>
+    </aside>
+  </section>
+
+  <section class="wrap strand-strip" aria-label="What you will build">
+    <div class="strand"><span class="strand__k">Layout &amp; type</span><span class="strand__v">cascade, flexbox, grid, colour</span></div>
+    <div class="strand"><span class="strand__k">Components</span><span class="strand__v">buttons, inputs, cards, dialogs</span></div>
+    <div class="strand"><span class="strand__k">Menus</span><span class="strand__v">navs, drawers, dropdowns</span></div>
+    <div class="strand"><span class="strand__k">Motion</span><span class="strand__v">easing, keyframes, 3D, scroll</span></div>
+    <div class="strand"><span class="strand__k">Art</span><span class="strand__v">pure-CSS scenes and charts</span></div>
+    <div class="strand"><span class="strand__k">Tools</span><span class="strand__v">real little apps to keep</span></div>
+  </section>
+
+  <section class="curriculum" id="curriculum">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">The map</p>
+          <h2 class="h2">100 days, six strands</h2>
+        </div>
+        <p class="section-head__note">Days get harder on purpose. Each one only needs what you learned before it &mdash; plus one new trick.</p>
+      </div>
+
+      <div class="toolbar" id="toolbar">
+        <div class="search">
+          <svg viewBox="0 0 20 20" aria-hidden="true" class="search__icon"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <label class="sr-only" for="filter">Search the 100 days</label>
+          <input id="filter" type="search" placeholder="Search: grid, spinner, hover, sunset…" autocomplete="off" spellcheck="false">
+          <kbd class="search__kbd" aria-hidden="true">/</kbd>
+        </div>
+        <div class="chips" id="catChips" role="group" aria-label="Filter by strand">
+          <button class="chip is-active" data-cat="All" type="button">All <span class="chip__n">100</span></button>
+          <button class="chip" data-cat="Foundations" type="button">Foundations <span class="chip__n">14</span></button>
+          <button class="chip" data-cat="Components" type="button">Components <span class="chip__n">20</span></button>
+          <button class="chip" data-cat="Menus" type="button">Menus <span class="chip__n">10</span></button>
+          <button class="chip" data-cat="Motion" type="button">Motion <span class="chip__n">20</span></button>
+          <button class="chip" data-cat="Art" type="button">Art <span class="chip__n">16</span></button>
+          <button class="chip" data-cat="Tools" type="button">Tools <span class="chip__n">20</span></button>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount" role="status" aria-live="polite">Showing 100 days</p>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>No day matches that. Try <button type="button" class="linkbtn" id="clearSearch">clearing the search</button>.</p>
+    </div>
+  </section>
+
+  <section class="how wrap" id="how">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">The method</p>
+        <h2 class="h2">Read it. Build it. Break it.</h2>
+      </div>
+      <p class="section-head__note">Ten minutes a day beats one heroic weekend. The point is repetition with attention.</p>
+    </div>
+    <ol class="how__grid">
+      <li class="how__card">
+        <span class="how__n">01</span>
+        <h3>Open the day</h3>
+        <p>Read the goal and the live preview. Before scrolling to the code, try to guess how it was built. Guessing is the exercise.</p>
+      </li>
+      <li class="how__card">
+        <span class="how__n">02</span>
+        <h3>Type it, don't paste</h3>
+        <p>Hand-copy the CSS into your own file. The errors your fingers make teach you the syntax faster than the code ever will.</p>
+      </li>
+      <li class="how__card">
+        <span class="how__n">03</span>
+        <h3>Then wreck it</h3>
+        <p>Every day ends with a challenge: change one measured thing and predict what happens. Prediction is what becomes skill.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="deploy wrap" id="deploy">
+    <div class="deploy__card">
+      <div>
+        <p class="eyebrow">Ship it</p>
+        <h2 class="h2">This site runs on GitHub Pages</h2>
+        <p class="lede lede--small">
+          There is no build step, no npm install, no bundler. Push these files to a repository and
+          turn on Pages &mdash; the whole curriculum is plain HTML, CSS and JavaScript.
+        </p>
+        <ol class="deploy__steps">
+          <li>Create a repository and push this folder to <code>main</code>.</li>
+          <li>In the repo: <strong>Settings → Pages → Source: Deploy from a branch</strong>.</li>
+          <li>Pick <code>main</code> and <code>/ (root)</code>, save, wait a minute.</li>
+          <li>Your app is live at <code>username.github.io/repo-name</code>.</li>
+        </ol>
+      </div>
+      <div class="deploy__art" aria-hidden="true">
+        <div class="deploy__browser">
+          <div class="deploy__dots"><i></i><i></i><i></i></div>
+          <div class="deploy__bar"></div>
+          <div class="deploy__hero"></div>
+          <div class="deploy__row"><i></i><i></i><i></i></div>
+          <div class="deploy__row"><i></i><i></i><i></i></div>
+          <div class="deploy__status"><span class="deploy__pulse"></span> live</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <div class="foot__brand">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <p><strong>100 Days of CSS</strong><br><span>Built by hand, one day at a time.</span></p>
+    </div>
+    <div class="foot__meta">
+      <p>Progress is saved in this browser only.</p>
+      <button class="linkbtn" id="resetProgress" type="button">Reset progress</button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/days/days-01-25.js"></script>
+<script src="assets/days/days-26-50.js"></script>
+<script src="assets/days/days-51-75.js"></script>
+<script src="assets/days/days-76-100.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/index.js"></script>
+</body>
+</html>
